@@ -8,7 +8,7 @@
         "check": "tsc --noEmit"
     },
     "dependencies": {
-        "viem": "^2.47.1"
+        "viem": "^2.58.10"
     },
     "devDependencies": {
         "@types/node": "20.19.27",
